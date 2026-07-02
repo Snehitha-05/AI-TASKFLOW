@@ -218,7 +218,7 @@ def get_subject_specific_examples(subject_category: str, user_context: dict) -> 
                 "practical": """
 - "Complete 20-minute full-body workout: 3 sets of 10 push-ups, 15 squats, 30-second plank, track form and progress"
   Resources: [{"title": "Fitness Blender Beginner Workouts", "type": "website", "url": "https://fitnessblender.com/", "description": "Free workout videos with proper form demos"}]
-- "Walk 5000 steps daily, track with fitness app, note energy levels and mood changes in workout journal"
+- "Walk 5500 steps daily, track with fitness app, note energy levels and mood changes in workout journal"
   Resources: [{"title": "Google Fit Step Counter", "type": "tool", "url": "https://www.google.com/fit/", "description": "Free fitness tracking app"}]
 - "Learn proper form for 5 basic exercises using YouTube tutorials, practice with bodyweight, film yourself for form check"
   Resources: [{"title": "Athlean-X Exercise Form", "type": "video", "url": "https://youtube.com/user/JDCav24", "description": "Professional exercise form demonstrations"}]

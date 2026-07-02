@@ -14,7 +14,7 @@ export const connectGoogleCalendar = createAsyncThunk(
     });
 
     window.open(
-      `http://localhost:5000/api/google/auth?state=${encodeURIComponent(stateData)}`,
+      `http://localhost:5500/api/google/auth?state=${encodeURIComponent(stateData)}`,
       "_blank"
     );
 
@@ -33,7 +33,7 @@ export const addTasksToCalendar = createAsyncThunk(
       const token = getState().auth.accessToken;
 
       const res = await axios.post(
-        "http://localhost:5000/api/google/calendar/add",
+        "http://localhost:5500/api/google/calendar/add",
         { goalId },
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -61,7 +61,7 @@ export const removeTasksFromCalendar = createAsyncThunk(
       const token = getState().auth.accessToken;
 
       const res = await axios.post(
-        "http://localhost:5000/api/google/calendar/remove",
+        "http://localhost:5500/api/google/calendar/remove",
         { goalId },
         {
           headers: {

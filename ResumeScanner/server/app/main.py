@@ -7,8 +7,8 @@ import json
 import aiofiles
 from datetime import datetime
 
-from app.services.parser import ResumeParser
-from app.services.gemini_ai import GeminiAI
+from server.app.services.parser import ResumeParser
+from server.app.services.gemini_ai import GeminiAI
 
 # Load environment variables
 load_dotenv()

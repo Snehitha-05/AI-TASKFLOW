@@ -1,17 +1,23 @@
 cd front-end
+/npm i
 npm run dev
 
 cd server 
+/npm i
 npm run dev
 
+
 cd GeminiAiMicroservice
-source venv/Scripts/activate
+python -m venv venv
+source venv/bin/activate
+/pip install -r requirements.txt
 python run_server.py
 
-python -m venv venv (if venv is not created)
+
 cd ResumeScanner
-cd server
-source venv/Scripts/activate
-uvicorn app.main:app --reload --port 10000
+python3 -m venv venv
+source venv/bin/activate
+/pip install -r requirements.txt
+uvicorn server.app.main:app --reload --port 10000
 
 mongosh mongodb+srv://divyaabotula1_db_user:u1C8ZZqh2wBqJ6Bo@cluster0.ofd8pdy.mongodb.net/

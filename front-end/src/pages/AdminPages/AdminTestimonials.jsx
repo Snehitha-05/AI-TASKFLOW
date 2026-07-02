@@ -103,7 +103,7 @@ const AdminTestimonials = () => {
     if (error) {
       setTimeout(() => {
         dispatch(clearError());
-      }, 5000);
+      }, 5500);
     }
   }, [error, dispatch]);
 

@@ -184,7 +184,7 @@ class TaskGenerator:
     def _generate_fitness_tasks(self, num_days: int, skill_level: str) -> List[str]:
         beginner_tasks = [
             "Complete 20-minute full-body workout: 3 sets of 10 push-ups, 15 bodyweight squats, 30-second plank hold",
-            "Walk 5000 steps tracking pace and heart rate, document energy levels and mood changes in fitness journal",
+            "Walk 5500 steps tracking pace and heart rate, document energy levels and mood changes in fitness journal",
             "Learn proper squat form using bodyweight, practice 3 sets of 12 reps with 90-second rest between sets",
             "Complete 15-minute morning stretching routine focusing on hip flexors, hamstrings, and shoulder mobility",
             "Do 10-minute HIIT workout: 30 seconds jumping jacks, 30 seconds rest, repeat 10 rounds with intensity tracking",

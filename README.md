@@ -149,7 +149,7 @@ VITE_appId=your_firebase_app_id
 VITE_measurementId=your_firebase_measurement_id
 
 # Backend Connection
-VITE_BACKEND_URL=http://localhost:5000
+VITE_BACKEND_URL=http://localhost:5500
 ```
 
 ### 3. Backend Configuration
@@ -164,7 +164,7 @@ Create `.env` file in `server` directory:
 ```env
 # Database
 MONGO_URI=your_mongodb_connection_string
-PORT=5000
+PORT=5500
 
 # Firebase Admin SDK
 FIREBASE_TYPE=service_account
@@ -221,7 +221,7 @@ python run_server.py
 cd server
 npm run dev
 ```
-*Server starts at: `http://localhost:5000`*
+*Server starts at: `http://localhost:5500`*
 
 **3. Frontend Application (Terminal 3):**
 ```bash
